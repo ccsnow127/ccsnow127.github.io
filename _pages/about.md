@@ -29,9 +29,9 @@ Hi, I'm `CiCi`! I am a Computer Science PhD student at Virginia Tech. My researc
 
 #### Internships & Experience
 
-* Research intern, [NEC Laboratories America](https://www.nec-labs.com/), advised by Dr. [Wei Cheng](https://sites.google.com/site/weichengunc/welcome-to-wei-chengs-homepage), <u>05/2026–08/2026</u>, working on multi-objective quality–diversity optimization of compact test suites that act as behavioral gates for self-evolving agents rewriting their own harness.
+* Research intern, [NEC Laboratories America](https://www.nec-labs.com/), advised by Dr. [Wei Cheng](https://sites.google.com/site/weichengunc/welcome-to-wei-chengs-homepage), <u>05/2026-08/2026</u>, working on test generation for self-evolving coding agents, producing compact test suites that verify agent behavior as agents rewrite their own harness.
 
-* Research intern, [NEC Laboratories America](https://www.nec-labs.com/), advised by Dr. [Wei Cheng](https://sites.google.com/site/weichengunc/welcome-to-wei-chengs-homepage), <u>01/2026–03/2026</u>, working on inference-time tree search to optimize code documentation for agent-oriented code reimplementation and migration.
+* Research intern, [NEC Laboratories America](https://www.nec-labs.com/), advised by Dr. [Wei Cheng](https://sites.google.com/site/weichengunc/welcome-to-wei-chengs-homepage), <u>01/2026-03/2026</u>, working on specification generation for coding agents, recovering behavioral specs from legacy codebases to support code reimplementation and migration.
 
 * Research intern, [MetaGPT (Atoms.dev)](https://atoms.dev/metagpt), <u>10/2024–12/2024</u>, working on testing LLM-generated software via static and dynamic analysis in sandboxed environments.
 
