@@ -21,13 +21,11 @@ social: true # includes social icons at the bottom of the page
 ---
 #### About Me
 
-Hi, I'm `CiCi`! I am a Computer Science PhD student at Virginia Tech. My research treats code as the representation in which intelligence can be executed, verified, and improved. I believe `coding intelligence opens the last mile toward AGI`: recursive self-improvement and world-model control can both be achieved via coding agents and their maintained artifacts. Specifically, my research circles around three pillars:
+Hi, I'm `CiCi`! I am a Computer Science PhD student at Virginia Tech. My research treats code as the representation in which intelligence can be executed, verified, and improved. I believe `coding intelligence opens the last mile toward AGI`: agents that can understand, check, and improve code can ultimately improve themselves. Specifically, my research circles around three pillars:
 
-* `Recursive Self-Improvement`: <u>agents that improve from their own trajectories and interactions.</u> At the system level, the harness, tools, and memory are formulated as programs and evolved as coding tasks; at the model level, the policy is fine-tuned on execution-verified rollouts, distilling inference-time search into the weights.
-
-* `Inference-Time Scaling`: <u>trading test-time compute for capability.</u> The agent searches over program edits and rollouts under verifiers grounded in execution, and the resulting feedback serves as a scalable reward signal for both search and RL.
-
-* `Code World Model`: <u>code as the state management for environments and agents.</u> Environments, trajectories, and agent states are represented as executable programs, casting planning as search within a verifiable simulator, toward worlds that are persistent, open-ended, and continuously improved.
+- `Agent-Oriented Software Engineering`: <u>coding agents beyond the data frontier.</u> Synthesizing verifiable training data and environments for low-resource languages and legacy codebases, where frontier agents still fail.
+- `Agent Verification`: <u>execution-grounded rewards for agents.</u> Building reliable verifiers, through tests and specs, that power RL with verifiable rewards (RLVR) and trustworthy evaluation.
+- `Recursive Self-Improvement`: <u>agents that evolve themselves.</u> Self-evolving harnesses and policies that turn test-time compute into lasting capability through search and RL.
 
 #### Internships & Experience
 
