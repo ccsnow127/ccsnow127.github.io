@@ -37,7 +37,7 @@ Hi, I'm `CiCi`! I am a Computer Science PhD student at Virginia Tech. My researc
 
 #### Awards
 
-* 2026 [Future Leaders of AI](https://aisummit.acm.org/future-leaders), ACM AI Leadership Summit.
+* [2026 Future Leaders of AI](https://aisummit.acm.org/future-leaders), ACM AI Leadership Summit.
 
 * 2026 ICML Golden Reviewer Award.
 
