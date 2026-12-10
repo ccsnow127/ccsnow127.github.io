@@ -23,7 +23,7 @@ social: true # includes social icons at the bottom of the page
 
 Hi, I'm `CiCi`! I am a Computer Science PhD student at Virginia Tech. My research treats code as the representation in which intelligence can be executed, verified, and improved. I believe `coding intelligence opens the last mile toward AGI`: agents that can understand, check, and improve code can ultimately improve themselves. Specifically, my research circles around three pillars:
 
-- `Agent-Oriented Software Engineering`: <u>coding agents beyond the data frontier.</u> Synthesizing verifiable training data and environments for low-resource languages and legacy codebases, where frontier agents still fail.
+- `Coding Intelligence`: <u>coding agents beyond the data frontier.</u> Synthesizing verifiable training data and environments for low-resource languages and legacy codebases, where frontier agents still fail.
 - `Agent Verification`: <u>execution-grounded rewards for agents.</u> Building reliable verifiers, through tests and specs, that power RL with verifiable rewards (RLVR) and trustworthy evaluation.
 - `Recursive Self-Improvement`: <u>agents that evolve themselves.</u> Self-evolving harnesses and policies that turn test-time compute into lasting capability through search and RL.
 
